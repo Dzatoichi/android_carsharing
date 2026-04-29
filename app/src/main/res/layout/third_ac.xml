@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:background="#FFFFFF">
+
+	<ScrollView
+		android:id="@+id/rfcyddrci6is"
+		android:layout_width="0dp"
+		android:layout_height="0dp"
+		android:background="#FFFFFF"
+		app:layout_constraintBottom_toTopOf="@+id/btnAddCar"
+		app:layout_constraintEnd_toEndOf="parent"
+		app:layout_constraintStart_toStartOf="parent"
+		app:layout_constraintTop_toTopOf="parent">
+
+		<androidx.constraintlayout.widget.ConstraintLayout
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content">
+
+			<!-- Header with back button and search -->
+			<LinearLayout
+				android:id="@+id/rduo6vflfq27"
+				android:layout_width="0dp"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="37dp"
+				android:layout_marginBottom="20dp"
+				android:orientation="horizontal"
+				app:layout_constraintEnd_toEndOf="parent"
+				app:layout_constraintStart_toStartOf="parent"
+				app:layout_constraintTop_toTopOf="parent">
+
+				<LinearLayout
+					android:id="@+id/rykv3g2sx71"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginEnd="110dp"
+					android:clickable="true"
+					android:focusable="true"
+					android:orientation="vertical">
+
+					<ImageView
+						android:id="@+id/ros5jr6ksuc"
+						android:layout_width="60dp"
+						android:layout_height="51dp"
+						android:scaleType="fitXY"
+						android:src="@drawable/back_button" />
+				</LinearLayout>
+
+				<LinearLayout
+					android:id="@+id/ruk4hhisynj"
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:layout_weight="1"
+					android:background="@drawable/fta"
+					android:clickable="true"
+					android:focusable="true"
+					android:gravity="center_vertical"
+					android:orientation="horizontal"
+					android:paddingVertical="16dp">
+
+					<com.google.android.material.imageview.ShapeableImageView
+						android:id="@+id/rol6c8r0637o"
+						android:layout_width="16dp"
+						android:layout_height="16dp"
+						android:layout_marginStart="3dp"
+						android:layout_marginEnd="9dp"
+						android:scaleType="fitXY"
+						android:src="@drawable/filter_icon"
+						app:shapeAppearanceOverlay="@style/cr8" />
+
+					<TextView
+						android:id="@+id/r22n275swyys"
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_weight="1"
+						android:text="Поиск по фильтру"
+						android:textColor="#F5F5F5"
+						android:textSize="16sp" />
+				</LinearLayout>
+			</LinearLayout>
+
+			<!-- RecyclerView for cars list -->
+			<androidx.recyclerview.widget.RecyclerView
+				android:id="@+id/recyclerViewCars"
+				android:layout_width="0dp"
+				android:layout_height="wrap_content"
+				android:paddingBottom="20dp"
+				app:layout_constraintEnd_toEndOf="parent"
+				app:layout_constraintStart_toStartOf="parent"
+				app:layout_constraintTop_toBottomOf="@+id/rduo6vflfq27" />
+
+		</androidx.constraintlayout.widget.ConstraintLayout>
+	</ScrollView>
+
+	<!-- Add car button at the bottom -->
+	<Button
+		android:id="@+id/btnAddCar"
+		android:layout_width="0dp"
+		android:layout_height="wrap_content"
+		android:layout_margin="16dp"
+		android:text="Добавить автомобиль"
+		android:background="@drawable/fta"
+		android:textColor="#FFFFFF"
+		android:textSize="16sp"
+		android:padding="16dp"
+		app:layout_constraintBottom_toBottomOf="parent"
+		app:layout_constraintEnd_toEndOf="parent"
+		app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

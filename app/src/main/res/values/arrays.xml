@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="brands_array">
+        <item>Все бренды</item>
+        <item>BMW</item>
+        <item>LADA</item>
+        <item>Aston Martin</item>
+        <item>SSC</item>
+        <item>Toyota</item>
+    </string-array>
+</resources>
